@@ -14,7 +14,7 @@ permissions: {}
 
 jobs:
   update:
-    uses: devenvy/ffmpeg-build/.github/workflows/update-lock.yml@fbe20aae56c90ddc24e50fbf0f831a55c7d1a98e # v0.0.26
+    uses: devenvy/ffmpeg-build/.github/workflows/update-lock.yml@d45688a188ceeb93375f52c85e4ed9903cbbfe9a # v0.0.27
     permissions:
       actions: write
       contents: write

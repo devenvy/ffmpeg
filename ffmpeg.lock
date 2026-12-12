@@ -58,6 +58,6 @@ libraries:
   vulkan-shim: 65b3936528cd92eb4ea3de485d03f858a3850484
   whisper.cpp: { version: 1.9.6, commit: 96ec4d9823e9d0211944172da35f9f29134af990 }
   x264: b35605ace3ddf7c1a5d67a2eb553f034aef41d55
-  x265: { version: 4.3, commit: e9b88125dc21393b3fd8d68e98083bdfb89778a8 }
+  x265: { version: 4.4, commit: 8a37c0476b0399002f45c371bfafaea1c3176838 }
   zimg: { version: 3.0.6, commit: f819b14e8f39d1282400b0d9543e8ef73c1b2bbd }
   zlib: { version: 1.4, commit: 99623ef7097352da7993ba614161fd6a311e046e }

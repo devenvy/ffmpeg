@@ -15,7 +15,7 @@ permissions: {}
 jobs:
   retry:
     if: github.event.workflow_run.conclusion == 'failure'
-    uses: devenvy/ffmpeg-build/.github/workflows/retry.yml@67b6cbb9445647a4571b31b05c40db2d03148fca # v0.0.29
+    uses: devenvy/ffmpeg-build/.github/workflows/retry.yml@3de8343b6122ba82155c98936cfea7ca5c2bbd0a # v0.0.30
     permissions:
       actions: write
       checks: read

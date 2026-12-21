@@ -12,7 +12,7 @@ permissions: {}
 
 jobs:
   release:
-    uses: devenvy/ffmpeg-build/.github/workflows/build.yml@3de8343b6122ba82155c98936cfea7ca5c2bbd0a # v0.0.30
+    uses: devenvy/ffmpeg-build/.github/workflows/build.yml@ccdb40f911bcd6afcca5988afc2573d07299c5b6 # v0.0.31
     permissions:
       contents: write # the GitHub releases
     with:

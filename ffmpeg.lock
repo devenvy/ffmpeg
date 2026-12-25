@@ -33,7 +33,7 @@ libraries:
   libva: { version: 2.24.1, commit: 710eb465c6277ee2cac3e6948767b01eebe7e77a }
   libvmaf: { version: 3.2.1, commit: f85a853692a8c730d0270cd733c8bb30b5b93b7c }
   libvorbis: { version: 1.3.7, commit: 0657aee69dec8508a0011f47f3b69d7538e9d262 }
-  libvpl: { version: 2.17.0, commit: d77f9195cf495b937631607333288fd917ae8939 }
+  libvpl: { version: 2.18.0, commit: 614c133fb0996eb3058af8ad297cbe7c8db01b31 }
   libvpx: { version: 1.17.0, commit: 6df3ec34557879fff673706f4a1d9fbd0f3a6f0e }
   libwebp: { version: 1.6.0, commit: 4fa21912338357f89e4fd51cf2368325b59e9bd9 }
   libxml2: { version: 2.15.4, commit: 96498992efa48d52b0e8b83058bd88dbdaf153c1 }

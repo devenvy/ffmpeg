@@ -16,7 +16,7 @@ permissions: {}
 
 jobs:
   check:
-    uses: devenvy/ffmpeg-build/.github/workflows/check.yml@ccdb40f911bcd6afcca5988afc2573d07299c5b6 # v0.0.31
+    uses: devenvy/ffmpeg-build/.github/workflows/check.yml@7625cd66d1a2eece9585c8af92882ba61c6d0825 # v0.0.32
     permissions:
       contents: read
   # the workflows: actionlint (mistakes) and zizmor (GitHub Actions security)
@@ -50,7 +50,7 @@ jobs:
         run: test "${CHECK}" = success && test "${LINT}" = success
   merge:
     needs: result
-    uses: devenvy/ffmpeg-build/.github/workflows/automerge.yml@ccdb40f911bcd6afcca5988afc2573d07299c5b6 # v0.0.31
+    uses: devenvy/ffmpeg-build/.github/workflows/automerge.yml@7625cd66d1a2eece9585c8af92882ba61c6d0825 # v0.0.32
     permissions:
       contents: write
       pull-requests: write
